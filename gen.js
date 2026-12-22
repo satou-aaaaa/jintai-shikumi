@@ -155,7 +155,7 @@
   const BIG = SYS.filter((s) => clean.filter((x) => x.s === s).length >= 2);
   loop("nakama", 40, (R, id) => { const s = BIG[Math.floor(R() * BIG.length)], x = pickN(R, clean.filter((y) => y.s === s), 1)[0], ds = pickN(R, ORGANS.filter((y) => y.s !== s && y.s2 !== s && !near(x, y)), 3);
     return add("nakama", id, { scene: Q(`次のうち、「${SYSW[s]}」の仲間はどれ？`), opts: [x.n, ...ds.map((d) => d.n)], ans: x.n, at: at(x, ...ds), src: S(x),
-      why: `${x.n}が${s}です。ほかは、${ds.map((d) => `${d.n}＝${d.s}`).join("・")}です。` }); });
+      why: `${x.n}は${s}の仲間です。ほかの仲間は、${ds.map((d) => `${d.n}（${d.s}）`).join("・")}です。` }); });
 
   // ── ふつう ──
   // 器官 → はたらき（ほかの3つは別の系の器官のはたらき）
