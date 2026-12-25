@@ -10,7 +10,7 @@
 
   // 出どころ（短い名前と URL）
   const SRC = {
-    liver: ["国立がん研究センター「肝臓の知識」", "https://www.ncc.go.jp/jp/information/knowledge/liver/001/index.html"],
+    liver: ["がん情報サービス「肝臓がん（肝細胞がん）について」", "https://ganjoho.jp/public/cancer/liver/about.html"],
     kidney: ["日本腎臓学会「腎臓の構造と働き」", "https://jsn.or.jp/general/kidneydisease/symptoms01.php"],
     stomach: ["がん情報サービス「胃がん」", "https://ganjoho.jp/public/cancer/stomach/print.html"],
     esoph: ["がん情報サービス「食道がんについて」", "https://ganjoho.jp/public/cancer/esophagus/about.html"],
